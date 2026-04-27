@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>EduVerse — Virtual Classroom</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="navbar">
+    <div class="nav-logo">
+      <span class="logo-icon">◈</span>
+      <span class="logo-text">virtual class room</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#features">Features</a></li>
+      <li><a href="#classrooms">Classrooms</a></li>
+      <li><a href="#meet">Meet</a></li>
+      <li><a href="#about">About</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="btn-outline" onclick="openModal('login')">Log In</button>
+      <button class="btn-primary" onclick="openModal('signup')">Get Started</button>
+    </div>
+    <button class="hamburger" onclick="toggleMenu()">&#9776;</button>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="orb orb1"></div>
+      <div class="orb orb2"></div>
+      <div class="orb orb3"></div>
+      <div class="grid-lines"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">🎓 Next-Generation Learning Platform</div>
+      <h1 class="hero-title">
+        Where Great and strong<br/>
+        <span class="gradient-text">Teachers</span> Meet<br/>
+        Curious <span class="gradient-text">Minds</span>
+      </h1>
+      <p class="hero-desc">
+        A beautifully designed virtual classroom that brings students and teachers together — live sessions, recorded lessons, 1-on-1 meetings, and real-time collaboration.
+      </p>
+      <div class="hero-cta">
+        <button class="btn-primary large" onclick="openModal('student')">
+          <span class="btn-icon">🎒</span> I'm a Student
+        </button>
+        <button class="btn-secondary large" onclick="openModal('teacher')">
+          <span class="btn-icon">📚</span> I'm a Teacher
+        </button>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><strong>12K+</strong><span>Students</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><strong>800+</strong><span>Teachers</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><strong>340+</strong><span>Classrooms</span></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="classroom-card floating">
+        <div class="card-header">
+          <span class="live-dot"></span> Live Now
+          <span class="card-subject">Mathematics — Grade 10</span>
+        </div>
+        <div class="card-teacher">
+          <div class="avatar av1">MR</div>
+          <div>
+            <div class="teacher-name">Mr. Richard</div>
+            <div class="teacher-title">Senior Math Teacher</div>
+          </div>
+        </div>
+        <div class="card-students">
+          <div class="student-avatars">
+            <div class="avatar av2">AL</div>
+            <div class="avatar av3">BK</div>
+            <div class="avatar av4">CM</div>
+            <div class="avatar more">+14</div>
+          </div>
+          <span>17 students attending</span>
+        </div>
+        <button class="join-btn">Join Class →</button>
+      </div>
+      <div class="mini-card mc1 float-slow">
+        <span>✅</span> Assignment submitted
+      </div>
+      <div class="mini-card mc2 float-med">
+        <span>📅</span> Session in 10 min
+      </div>
+      <div class="mini-card mc3 float-fast">
+        <span>💬</span> Teacher replied
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="features" id="features">
+    <div class="section-header">
+      <div class="section-tag">Everything You Need</div>
+      <h2>Built for <span class="gradient-text">Real Learning</span></h2>
+      <p>Tools that make education feel natural, personal, and effective.</p>
+    </div>
+    <div class="features-grid">
+      <div class="feature-card fc-large">
+        <div class="feature-icon">🖥️</div>
+        <h3>Live Virtual Classrooms</h3>
+        <p>Real-time video lessons with interactive whiteboards, screen sharing, polls, and hand-raise features — everything a physical classroom offers, and more.</p>
+        <div class="feature-tag">For Students & Teachers</div>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">📹</div>
+        <h3>Recorded Lessons</h3>
+        <p>Every session recorded and indexed automatically. Students can rewatch at their own pace with timestamps and smart search.</p>
+        <div class="feature-tag">On-Demand</div>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🗓️</div>
+        <h3>1-on-1 Meetings</h3>
+        <p>Students can book private sessions with teachers. Integrated calendar, reminders, and video chat built in.</p>
+        <div class="feature-tag">Private Sessions</div>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">📝</div>
+        <h3>Smart Assignments</h3>
+        <p>Teachers create, distribute, and grade assignments digitally. Students submit work and get AI-powered feedback instantly.</p>
+        <div class="feature-tag">Automated</div>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">💬</div>
+        <h3>Class Chat & Forums</h3>
+        <p>Threaded discussions, Q&A boards, and direct messaging — keep conversation flowing inside every classroom.</p>
+        <div class="feature-tag">Community</div>
+      </div>
+      <div class="feature-card fc-accent">
+        <div class="feature-icon">📊</div>
+        <h3>Progress Dashboard</h3>
+        <p>Visual analytics for students and teachers. Track attendance, grades, completion rates, and learning trends over time.</p>
+        <div class="feature-tag">Analytics</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CLASSROOMS -->
+  <section class="classrooms" id="classrooms">
+    <div class="section-header light">
+      <div class="section-tag">Explore Rooms</div>
+      <h2>Active <span class="gradient-text">Classrooms</span></h2>
+      <p>Browse rooms currently open or scheduled for today.</p>
+    </div>
+    <div class="classrooms-grid">
+      <div class="room-card">
+        <div class="room-top">
+          <span class="subject-badge math">Math</span>
+          <span class="status live"><span class="pulse"></span>Live</span>
+        </div>
+        <h3>Algebra & Quadratic Equations</h3>
+        <div class="room-teacher">
+          <div class="avatar av1 sm">MR</div> Mr. Richard
+        </div>
+        <div class="room-meta">
+          <span>👥 17 students</span>
+          <span>⏱ 35 min left</span>
+        </div>
+        <button class="join-room-btn" onclick="openModal('join')">Join Room</button>
+      </div>
+      <div class="room-card">
+        <div class="room-top">
+          <span class="subject-badge science">Science</span>
+          <span class="status live"><span class="pulse"></span>Live</span>
+        </div>
+        <h3>Cell Biology & Mitosis</h3>
+        <div class="room-teacher">
+          <div class="avatar av5 sm">SP</div> Ms. Parker
+        </div>
+        <div class="room-meta">
+          <span>👥 22 students</span>
+          <span>⏱ 50 min left</span>
+        </div>
+        <button class="join-room-btn" onclick="openModal('join')">Join Room</button>
+      </div>
+      <div class="room-card">
+        <div class="room-top">
+          <span class="subject-badge english">English</span>
+          <span class="status soon">In 15 min</span>
+        </div>
+        <h3>Shakespeare & Modern Drama</h3>
+        <div class="room-teacher">
+          <div class="avatar av6 sm">LW</div> Mrs. Williams
+        </div>
+        <div class="room-meta">
+          <span>👥 11 enrolled</span>
+          <span>📅 2:00 PM</span>
+        </div>
+        <button class="join-room-btn outline" onclick="openModal('join')">Set Reminder</button>
+      </div>
+      <div class="room-card">
+        <div class="room-top">
+          <span class="subject-badge history">History</span>
+          <span class="status soon">In 1 hr</span>
+        </div>
+        <h3>World War II — Key Events</h3>
+        <div class="room-teacher">
+          <div class="avatar av7 sm">JK</div> Mr. Khan
+        </div>
+        <div class="room-meta">
+          <span>👥 19 enrolled</span>
+          <span>📅 3:30 PM</span>
+        </div>
+        <button class="join-room-btn outline" onclick="openModal('join')">Set Reminder</button>
+      </div>
+      <div class="room-card">
+        <div class="room-top">
+          <span class="subject-badge cs">Comp. Sci</span>
+          <span class="status live"><span class="pulse"></span>Live</span>
+        </div>
+        <h3>Python: Functions & Loops</h3>
+        <div class="room-teacher">
+          <div class="avatar av8 sm">NA</div> Mr. Ahmed
+        </div>
+        <div class="room-meta">
+          <span>👥 30 students</span>
+          <span>⏱ 20 min left</span>
+        </div>
+        <button class="join-room-btn" onclick="openModal('join')">Join Room</button>
+      </div>
+      <div class="room-card add-room" onclick="openModal('create')">
+        <div class="add-icon">＋</div>
+        <h3>Create New Room</h3>
+        <p>Teachers can open a classroom in seconds</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- MEET SECTION -->
+  <section class="meet-section" id="meet">
+    <div class="meet-inner">
+      <div class="meet-text">
+        <div class="section-tag">1-on-1 Sessions</div>
+        <h2>Schedule a <span class="gradient-text">Meeting</span> with Your Teacher</h2>
+        <p>Need extra help? Book a private video session directly with your teacher. Choose a time that works for both of you — it's that simple.</p>
+        <ul class="meet-list">
+          <li><span class="check">✔</span> Browse available teacher slots</li>
+          <li><span class="check">✔</span> Instant calendar booking</li>
+          <li><span class="check">✔</span> Video call link sent automatically</li>
+          <li><span class="check">✔</span> Session notes shared after meeting</li>
+        </ul>
+        <button class="btn-primary large" onclick="openModal('meeting')">Book a Meeting</button>
+      </div>
+      <div class="meet-visual">
+        <div class="calendar-widget">
+          <div class="cal-header">
+            <span>◀</span>
+            <strong>April 2026</strong>
+            <span>▶</span>
+          </div>
+          <div class="cal-days">
+            <span>Mo</span><span>Tu</span><span>We</span><span>Th</span><span>Fr</span><span>Sa</span><span>Su</span>
+          </div>
+          <div class="cal-dates">
+            <span class="past">1</span><span class="past">2</span><span class="past">3</span>
+            <span class="past">4</span><span class="past">5</span><span class="past">6</span><span class="past">7</span>
+            <span class="past">8</span><span class="past">9</span><span class="past">10</span>
+            <span class="past">11</span><span class="past">12</span><span class="past">13</span><span class="past">14</span>
+            <span class="past">15</span><span class="past">16</span><span class="past">17</span>
+            <span class="past">18</span><span class="past">19</span><span class="past">20</span><span class="past">21</span>
+            <span class="past">22</span><span class="today">23</span><span class="avail">24</span>
+            <span class="avail">25</span><span>26</span><span>27</span><span>28</span>
+            <span class="avail">29</span><span class="avail">30</span><span></span>
+          </div>
+          <div class="time-slots">
+            <div class="slot available" onclick="selectSlot(this)">9:00 AM — Mr. Richard</div>
+            <div class="slot available" onclick="selectSlot(this)">11:30 AM — Ms. Parker</div>
+            <div class="slot booked">2:00 PM — Booked</div>
+            <div class="slot available" onclick="selectSlot(this)">4:00 PM — Mrs. Williams</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ROLES SECTION -->
+  <section class="roles-section" id="about">
+    <div class="section-header">
+      <div class="section-tag">Two Portals, One Platform</div>
+      <h2>Designed for <span class="gradient-text">Everyone</span></h2>
+    </div>
+    <div class="roles-grid">
+      <div class="role-card student-card">
+        <div class="role-icon">🎒</div>
+        <h3>Student Portal</h3>
+        <ul>
+          <li>Join live classes with one click</li>
+          <li>Watch recorded lessons anytime</li>
+          <li>Submit assignments & get grades</li>
+          <li>Book 1-on-1 teacher sessions</li>
+          <li>Track your learning progress</li>
+          <li>Chat with classmates & teachers</li>
+        </ul>
+        <button class="btn-primary" onclick="openModal('student')">Enter as Student</button>
+      </div>
+      <div class="role-card teacher-card">
+        <div class="role-icon">📚</div>
+        <h3>Teacher Portal</h3>
+        <ul>
+          <li>Create & manage classrooms</li>
+          <li>Launch live video lessons</li>
+          <li>Create & grade assignments</li>
+          <li>Set availability for meetings</li>
+          <li>View student analytics</li>
+          <li>Send announcements & resources</li>
+        </ul>
+        <button class="btn-secondary" onclick="openModal('teacher')">Enter as Teacher</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="logo-icon">◈</span>
+        <span class="logo-text">VIRTUAL CLASS ROOM</span>
+        <p>Bringing students and teachers together in a world-class virtual learning environment.</p>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <h4>Platform</h4>
+          <a href="#">Classrooms</a>
+          <a href="#">Assignments</a>
+          <a href="#">Meetings</a>
+          <a href="#">Progress</a>
+        </div>
+        <div class="footer-col">
+          <h4>Support</h4>
+          <a href="#">Help Center</a>
+          <a href="#">Contact Us</a>
+          <a href="#">Tutorials</a>
+          <a href="#">Community</a>
+        </div>
+        <div class="footer-col">
+          <h4>Legal</h4>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Use</a>
+          <a href="#">Cookie Policy</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 EduVerse. All rights reserved.</span>
+      <span>Made with ❤️ for learners everywhere</span>
+    </div>
+  </footer>
+
+  <!-- MODAL OVERLAY -->
+  <div class="modal-overlay" id="modalOverlay" onclick="closeModal()">
+    <div class="modal" id="modal" onclick="event.stopPropagation()">
+      <button class="modal-close" onclick="closeModal()">✕</button>
+      <div id="modal-content"></div>
+    </div>
+  </div>
+
+  <script>
+    // ── NAV SCROLL ──
+    window.addEventListener('scroll', () => {
+      document.querySelector('.navbar').classList.toggle('scrolled', window.scrollY > 40);
+    });
+
+    function toggleMenu() {
+      document.querySelector('.nav-links').classList.toggle('open');
+    }
+
+    // ── SLOT SELECTION ──
+    function selectSlot(el) {
+      document.querySelectorAll('.slot').forEach(s => s.classList.remove('selected'));
+      el.classList.add('selected');
+    }
+
+    // ── MODAL ──
+    const modals = {
+      login: {
+        title: 'Welcome Back',
+        html: `
+          <p class="modal-sub">Log in to your EduVerse account</p>
+          <div class="role-tabs">
+            <button class="rtab active" onclick="switchTab(this,'student-login')">Student</button>
+            <button class="rtab" onclick="switchTab(this,'teacher-login')">Teacher</button>
+          </div>
+          <div id="student-login" class="tab-pane active">
+            <div class="form-group"><label>Student ID / Email</label><input type="text" placeholder="e.g. stu_2024@school.edu"/></div>
+            <div class="form-group"><label>Password</label><input type="password" placeholder="••••••••"/></div>
+            <button class="btn-primary full">Log In as Student</button>
+          </div>
+          <div id="teacher-login" class="tab-pane">
+            <div class="form-group"><label>Teacher Email</label><input type="text" placeholder="teacher@school.edu"/></div>
+            <div class="form-group"><label>Password</label><input type="password" placeholder="••••••••"/></div>
+            <button class="btn-secondary full">Log In as Teacher</button>
+          </div>`
+      },
+      signup: {
+        title: 'Join EduVerse',
+        html: `
+          <p class="modal-sub">Create your free account today</p>
+          <div class="role-tabs">
+            <button class="rtab active" onclick="switchTab(this,'stu-signup')">Student</button>
+            <button class="rtab" onclick="switchTab(this,'tea-signup')">Teacher</button>
+          </div>
+          <div id="stu-signup" class="tab-pane active">
+            <div class="form-group"><label>Full Name</label><input type="text" placeholder="Your name"/></div>
+            <div class="form-group"><label>Email</label><input type="email" placeholder="student@email.com"/></div>
+            <div class="form-group"><label>School / Institution</label><input type="text" placeholder="School name"/></div>
+            <div class="form-group"><label>Password</label><input type="password" placeholder="••••••••"/></div>
+            <button class="btn-primary full">Sign Up as Student</button>
+          </div>
+          <div id="tea-signup" class="tab-pane">
+            <div class="form-group"><label>Full Name</label><input type="text" placeholder="Your name"/></div>
+            <div class="form-group"><label>Email</label><input type="email" placeholder="teacher@school.edu"/></div>
+            <div class="form-group"><label>Subject Specialization</label><input type="text" placeholder="e.g. Mathematics"/></div>
+            <div class="form-group"><label>Password</label><input type="password" placeholder="••••••••"/></div>
+            <button class="btn-secondary full">Sign Up as Teacher</button>
+          </div>`
+      },
+      student: {
+        title: '🎒 Student Dashboard',
+        html: `
+          <p class="modal-sub">Your learning hub — all in one place</p>
+          <div class="dash-grid">
+            <div class="dash-item" style="background:var(--accent1-soft)"><span>📺</span><strong>Live Classes</strong><small>3 active now</small></div>
+            <div class="dash-item" style="background:var(--accent2-soft)"><span>📋</span><strong>Assignments</strong><small>2 pending</small></div>
+            <div class="dash-item" style="background:var(--accent3-soft)"><span>📅</span><strong>My Meetings</strong><small>1 upcoming</small></div>
+            <div class="dash-item" style="background:var(--accent4-soft)"><span>📊</span><strong>My Progress</strong><small>78% avg</small></div>
+          </div>
+          <button class="btn-primary full" onclick="closeModal()">Go to Full Dashboard →</button>`
+      },
+      teacher: {
+        title: '📚 Teacher Dashboard',
+        html: `
+          <p class="modal-sub">Manage your classrooms and students</p>
+          <div class="dash-grid">
+            <div class="dash-item" style="background:var(--accent1-soft)"><span>🖥️</span><strong>My Classrooms</strong><small>4 active</small></div>
+            <div class="dash-item" style="background:var(--accent2-soft)"><span>📝</span><strong>Assignments</strong><small>12 to grade</small></div>
+            <div class="dash-item" style="background:var(--accent3-soft)"><span>👥</span><strong>Students</strong><small>87 enrolled</small></div>
+            <div class="dash-item" style="background:var(--accent4-soft)"><span>📅</span><strong>Meetings</strong><small>3 booked</small></div>
+          </div>
+          <button class="btn-secondary full" onclick="closeModal()">Go to Full Dashboard →</button>`
+      },
+      join: {
+        title: 'Join Classroom',
+        html: `
+          <p class="modal-sub">Enter a room code or browse open classes</p>
+          <div class="form-group"><label>Room Code</label><input type="text" placeholder="e.g. EDU-2024-MATH" style="font-size:1.1rem;letter-spacing:2px"/></div>
+          <button class="btn-primary full">Join Now →</button>
+          <div class="divider"><span>or browse below</span></div>
+          <div class="quick-rooms">
+            <div class="qroom"><span class="subject-badge math">Math</span> Algebra — Mr. Richard <button class="btn-xs">Join</button></div>
+            <div class="qroom"><span class="subject-badge cs">CS</span> Python — Mr. Ahmed <button class="btn-xs">Join</button></div>
+            <div class="qroom"><span class="subject-badge science">Sci</span> Biology — Ms. Parker <button class="btn-xs">Join</button></div>
+          </div>`
+      },
+      create: {
+        title: '🖥️ Create a Classroom',
+        html: `
+          <p class="modal-sub">Set up your virtual room in seconds</p>
+          <div class="form-group"><label>Room Name</label><input type="text" placeholder="e.g. Grade 10 Mathematics"/></div>
+          <div class="form-group"><label>Subject</label>
+            <select><option>Mathematics</option><option>Science</option><option>English</option><option>History</option><option>Computer Science</option><option>Other</option></select>
+          </div>
+          <div class="form-group"><label>Start Time</label><input type="datetime-local"/></div>
+          <div class="form-group"><label>Duration</label>
+            <select><option>30 minutes</option><option>45 minutes</option><option>60 minutes</option><option>90 minutes</option></select>
+          </div>
+          <button class="btn-secondary full">Create Room →</button>`
+      },
+      meeting: {
+        title: '📅 Book a Meeting',
+        html: `
+          <p class="modal-sub">Schedule a private session with your teacher</p>
+          <div class="form-group"><label>Select Teacher</label>
+            <select><option>Mr. Richard — Math</option><option>Ms. Parker — Science</option><option>Mrs. Williams — English</option><option>Mr. Khan — History</option><option>Mr. Ahmed — CS</option></select>
+          </div>
+          <div class="form-group"><label>Preferred Date</label><input type="date"/></div>
+          <div class="form-group"><label>Available Slots</label>
+            <select><option>9:00 AM – 9:30 AM</option><option>11:30 AM – 12:00 PM</option><option>4:00 PM – 4:30 PM</option></select>
+          </div>
+          <div class="form-group"><label>Topic / Notes</label><input type="text" placeholder="What do you need help with?"/></div>
+          <button class="btn-primary full">Confirm Booking →</button>`
+      }
+    };
+
+    function openModal(type) {
+      const m = modals[type];
+      if (!m) return;
+      document.getElementById('modal-content').innerHTML = `<h2 class="modal-title">${m.title}</h2>${m.html}`;
+      document.getElementById('modalOverlay').classList.add('active');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeModal() {
+      document.getElementById('modalOverlay').classList.remove('active');
+      document.body.style.overflow = '';
+    }
+
+    function switchTab(btn, targetId) {
+      btn.closest('.role-tabs').querySelectorAll('.rtab').forEach(t => t.classList.remove('active'));
+      btn.classList.add('active');
+      btn.closest('.modal').querySelectorAll('.tab-pane').forEach(p => p.classList.remove('active'));
+      document.getElementById(targetId).classList.add('active');
+    }
+
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
+  </script>
+</body>
+</html>
